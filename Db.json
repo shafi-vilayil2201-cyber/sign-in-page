@@ -1,0 +1,41 @@
+{
+  "users": [
+    {
+      "id": "8300",
+      "name": "shafi",
+      "email": "shafi@gmail.com"
+    },
+    {
+      "id": "b0f1",
+      "name": "muhammed safuwan ",
+      "email": "sjfjs@gmail.com"
+    },
+    {
+      "id": "61c5",
+      "name": "",
+      "email": ""
+    },
+    {
+      "id": "b05f",
+      "name": "",
+      "email": ""
+    },
+    {
+      "id": "c108",
+      "name": "",
+      "email": ""
+    },
+    {
+      "id": "6e4e",
+      "name": "shafi",
+      "email": "shafi@gmail.com",
+      "password": "12345"
+    },
+    {
+      "id": "db33",
+      "name": "shafi",
+      "email": "shafi@gmail.com",
+      "password": "12345"
+    }
+  ]
+}
